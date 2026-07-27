@@ -1,3 +1,7 @@
+> **Note**
+
+> This repository contains an academic group project developed as part of our coursework. It is published here to showcase the project's implementation and my contribution to the work.
+
 # Phishing Email Detection System
 
 ## Overview
@@ -245,8 +249,15 @@ This project helped strengthen skills in:
 
 ## Author
 
-Rohini Reddy
+## Team
 
-Computer Science Engineering Student
+This project was developed as part of an academic group project.
 
-Passionate about Machine Learning, Artificial Intelligence, and Full-Stack Development.
+### Team Members
+
+- Rohini Reddy
+- Pratheekshan
+- Charan Kumar Reddy
+- Sai Uday Kiran
+
+Each member contributed to different aspects of the project, including machine learning model development, frontend development, backend development, testing, and documentation.
